@@ -1,0 +1,27 @@
+name: quote_generator
+description: A production-quality Random Quote Generator app built with Flutter using MVVM architecture.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+  flutter_launcher_icons: ^0.13.1
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/images/icon.png"  
+
+flutter:
+  uses-material-design: true
